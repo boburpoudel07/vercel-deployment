@@ -2,7 +2,7 @@
 
 Personal portfolio site built with HTML, CSS, and vanilla JavaScript.
 
-Live at: https://vercel-deployment-boburpoudel07.vercel.app (updated after deploy)
+Live at: https://boburpoudel.vercel.app (updated after deploy)
 
 ## Stack
 
